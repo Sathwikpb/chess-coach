@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d222b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Chess Coach">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>Chess Coach</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314171c'/%3E%3Ctext x='32' y='50' font-size='50' text-anchor='middle' fill='%237fc56b'%3E%E2%99%9E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1><span aria-hidden="true">♞</span> Chess Coach</h1>
+    <nav aria-label="Sections">
+      <button type="button" data-tab="course"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C9.8 5 6.8 4.5 3.5 5v13.5c3.3-.5 6.3 0 8.5 1.5 2.2-1.5 5.2-2 8.5-1.5V5c-3.3-.5-6.3 0-8.5 1.5zm0 0V20"/></svg>Learn</button>
+      <button type="button" data-tab="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z"/></svg>Play</button>
+      <button type="button" data-tab="openings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V3.5m0 1h12.5l-3 3.75 3 3.75H6"/></svg>Openings</button>
+      <button type="button" data-tab="train"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/></svg>Training</button>
+      <div class="more-menu">
+        <button type="button" data-tab="visual">Visual lessons</button>
+        <button type="button" data-tab="path">My path</button>
+        <button type="button" data-tab="guide">Guide</button>
+      </div>
+      <button type="button" class="more" data-more aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>More</button>
+    </nav>
+  </header>
+  <main>
+    <section id="tab-course" hidden></section>
+    <section id="tab-path" hidden></section>
+    <section id="tab-visual" hidden></section>
+    <section id="tab-play" hidden></section>
+    <section id="tab-openings" hidden></section>
+    <section id="tab-train" hidden></section>
+    <section id="tab-guide" hidden></section>
+  </main>
+  <noscript><p>This app needs JavaScript switched on.</p></noscript>
+  <footer>Runs entirely on your device. Piece drawings by Colin M.L. Burnett (BSD licence).</footer>
+
+  <script src="js/engine.js"></script>
+  <script src="js/openings.js"></script>
+  <script src="js/insight.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/branches.js"></script>
+  <script src="js/replies.js"></script>
+  <script src="js/coach.js"></script>
+  <script src="js/pieces.js"></script>
+  <script src="js/words.js"></script>
+  <script src="js/mini.js"></script>
+  <script src="js/course.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/brain.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/play.js"></script>
+  <script src="js/openings-ui.js"></script>
+  <script src="js/visual.js"></script>
+  <script src="js/puzzles.js"></script>
+  <script src="js/train.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/course-ui.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/install.js"></script>
+</body>
+</html>
